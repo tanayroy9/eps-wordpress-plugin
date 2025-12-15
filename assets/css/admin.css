@@ -1,0 +1,8 @@
+#eps_transections_show {
+    
+    font-size: 12px !important;
+}
+
+#eps_transections_show tr, #eps_transections_show th, #eps_transections_show td{
+    border: .1px solid black !important;
+}
